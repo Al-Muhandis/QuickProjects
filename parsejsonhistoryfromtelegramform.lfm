@@ -303,6 +303,14 @@ object FrmMain: TFrmMain
         Caption = 'Doc as Video or Photo'
         TabOrder = 15
       end
+      object ChckBxVideoNote: TCheckBox
+        Left = 712
+        Height = 24
+        Top = 288
+        Width = 115
+        Caption = 'Note as Video'
+        TabOrder = 16
+      end
     end
   end
   object IniPropStorage1: TIniPropStorage

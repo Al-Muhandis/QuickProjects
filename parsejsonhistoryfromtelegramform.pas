@@ -38,6 +38,7 @@ type
     ChckBxStrictFilter: TCheckBox;
     ChckBxStatLogger: TCheckBox;
     ChckBxAltDocAsMedia: TCheckBox;
+    ChckBxVideoNote: TCheckBox;
     DateTimePickerN: TDateTimePicker;
     DrctryEdtStat: TDirectoryEdit;
     FlNmEdtCompletedUsers: TFileNameEdit;
@@ -438,6 +439,8 @@ var
             GetListFromMedia(m).AddToUserList(aName, aID)
           else
             if ChckBxAltDocAsMedia.Checked and (aMsgObject.IndexOfName(_MediaTypeNames[tmtDocument])>-1) then
+              GetListFromMedia(m).AddToUserList(aName, aID);
+            if ChckBxVideoNote.Checked and (aMsgObject.IndexOfName(_MediaTypeNames[tmtVideoNote])>-1) then
               GetListFromMedia(m).AddToUserList(aName, aID);
           aAddToList:=aAddToList and (GetListFromMedia(m).GetCount(aID)>=MediaCount[m]);
         end;
